@@ -1,0 +1,149 @@
+{
+ "updated_at": "2026-12-31T16:40:04+00:00",
+ "showdate": "2026-12-30",
+ "venue": "Madison Square Garden",
+ "city": "New York",
+ "state": "NY",
+ "complete": true,
+ "phishnet_url": "https://phish.net/setlists/phish-december-30-2026-madison-square-garden-new-york-ny-usa.html",
+ "sets": [
+  {
+   "label": "1",
+   "display": "Set 1",
+   "songs": [
+    {
+     "title": "Stash",
+     "transition": ",",
+     "length_secs": null,
+     "footnote": null
+    },
+    {
+     "title": "Buried Alive",
+     "transition": ">",
+     "length_secs": null,
+     "footnote": null
+    },
+    {
+     "title": "AC/DC Bag",
+     "transition": ">",
+     "length_secs": null,
+     "footnote": null
+    },
+    {
+     "title": "Dinner and a Movie",
+     "transition": ">",
+     "length_secs": null,
+     "footnote": "Trey on mini drum kit. Unfinished."
+    },
+    {
+     "title": "Fuego",
+     "transition": ">",
+     "length_secs": null,
+     "footnote": "Unfinished."
+    },
+    {
+     "title": "Letting Go",
+     "transition": ",",
+     "length_secs": null,
+     "footnote": null
+    },
+    {
+     "title": "Divided Sky",
+     "transition": ",",
+     "length_secs": null,
+     "footnote": null
+    },
+    {
+     "title": "Wolfman's Brother",
+     "transition": "",
+     "length_secs": null,
+     "footnote": null
+    }
+   ]
+  },
+  {
+   "label": "2",
+   "display": "Set 2",
+   "songs": [
+    {
+     "title": "Sigma Oasis",
+     "transition": ">",
+     "length_secs": null,
+     "footnote": null
+    },
+    {
+     "title": "Simple",
+     "transition": "->",
+     "length_secs": null,
+     "footnote": null
+    },
+    {
+     "title": "Ruby Waves",
+     "transition": ",",
+     "length_secs": null,
+     "footnote": "Trey on mini drum kit."
+    },
+    {
+     "title": "Pillow Jets",
+     "transition": ",",
+     "length_secs": null,
+     "footnote": null
+    },
+    {
+     "title": "Tube",
+     "transition": ">",
+     "length_secs": null,
+     "footnote": null
+    },
+    {
+     "title": "What's the Use?",
+     "transition": ">",
+     "length_secs": null,
+     "footnote": null
+    },
+    {
+     "title": "Split Open and Melt",
+     "transition": "",
+     "length_secs": null,
+     "footnote": null
+    }
+   ]
+  },
+  {
+   "label": "e",
+   "display": "Encore",
+   "songs": [
+    {
+     "title": "The Moma Dance",
+     "transition": ">",
+     "length_secs": null,
+     "footnote": null
+    },
+    {
+     "title": "Prince Caspian",
+     "transition": "",
+     "length_secs": null,
+     "footnote": null
+    }
+   ]
+  }
+ ],
+ "gaps": {
+  "stash": 7,
+  "buried-alive": 5,
+  "ac-dc-bag": 1,
+  "dinner-and-a-movie": 23,
+  "fuego": 2,
+  "divided-sky": 5,
+  "wolfman-s-brother": 1,
+  "sigma-oasis": 6,
+  "simple": 6,
+  "ruby-waves": 4,
+  "pillow-jets": 8,
+  "tube": 4,
+  "what-s-the-use": 2,
+  "split-open-and-melt": 6,
+  "the-moma-dance": 6,
+  "prince-caspian": 1
+ }
+}
