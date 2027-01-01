@@ -1,0 +1,212 @@
+{
+ "updated_at": "2027-01-01T10:12:25+00:00",
+ "showdate": "2026-12-31",
+ "venue": "Madison Square Garden",
+ "city": "New York",
+ "state": "NY",
+ "complete": true,
+ "phishnet_url": "https://phish.net/setlists/phish-december-31-2026-madison-square-garden-new-york-ny-usa.html",
+ "sets": [
+  {
+   "label": "1",
+   "display": "Set 1",
+   "songs": [
+    {
+     "title": "Punch You in the Eye",
+     "transition": ">",
+     "length_secs": null,
+     "footnote": null
+    },
+    {
+     "title": "Back on the Train",
+     "transition": ",",
+     "length_secs": null,
+     "footnote": null
+    },
+    {
+     "title": "Theme from the Bottom",
+     "transition": ",",
+     "length_secs": null,
+     "footnote": null
+    },
+    {
+     "title": "NICU",
+     "transition": ">",
+     "length_secs": null,
+     "footnote": null
+    },
+    {
+     "title": "My Friend, My Friend",
+     "transition": ">",
+     "length_secs": null,
+     "footnote": "Trey on mini drum kit. No \"Myfe\" ending."
+    },
+    {
+     "title": "Evolve",
+     "transition": ",",
+     "length_secs": null,
+     "footnote": null
+    },
+    {
+     "title": "Monsters",
+     "transition": ",",
+     "length_secs": null,
+     "footnote": null
+    },
+    {
+     "title": "Possum",
+     "transition": "",
+     "length_secs": null,
+     "footnote": null
+    }
+   ]
+  },
+  {
+   "label": "2",
+   "display": "Set 2",
+   "songs": [
+    {
+     "title": "Chalk Dust Torture",
+     "transition": ">",
+     "length_secs": null,
+     "footnote": null
+    },
+    {
+     "title": "No Men In No Man's Land",
+     "transition": ">",
+     "length_secs": null,
+     "footnote": null
+    },
+    {
+     "title": "Dirt",
+     "transition": ",",
+     "length_secs": null,
+     "footnote": null
+    },
+    {
+     "title": "Mercury",
+     "transition": ">",
+     "length_secs": null,
+     "footnote": null
+    },
+    {
+     "title": "Golden Age",
+     "transition": "->",
+     "length_secs": null,
+     "footnote": null
+    },
+    {
+     "title": "Everything's Right",
+     "transition": "",
+     "length_secs": null,
+     "footnote": null
+    }
+   ]
+  },
+  {
+   "label": "3",
+   "display": "Set 3",
+   "songs": [
+    {
+     "title": "Free",
+     "transition": ",",
+     "length_secs": null,
+     "footnote": null
+    },
+    {
+     "title": "Drift While You're Sleeping",
+     "transition": ">",
+     "length_secs": null,
+     "footnote": null
+    },
+    {
+     "title": "Auld Lang Syne",
+     "transition": ",",
+     "length_secs": null,
+     "footnote": null
+    },
+    {
+     "title": "You Enjoy Myself",
+     "transition": "->",
+     "length_secs": null,
+     "footnote": null
+    },
+    {
+     "title": "Blaze On",
+     "transition": ",",
+     "length_secs": null,
+     "footnote": null
+    },
+    {
+     "title": "Waste",
+     "transition": ",",
+     "length_secs": null,
+     "footnote": null
+    },
+    {
+     "title": "Julius",
+     "transition": "",
+     "length_secs": null,
+     "footnote": null
+    }
+   ]
+  },
+  {
+   "label": "e",
+   "display": "Encore",
+   "songs": [
+    {
+     "title": "Also Sprach Zarathustra",
+     "transition": ">",
+     "length_secs": null,
+     "footnote": null
+    },
+    {
+     "title": "Golgi Apparatus",
+     "transition": ">",
+     "length_secs": null,
+     "footnote": null
+    },
+    {
+     "title": "Wilson",
+     "transition": ">",
+     "length_secs": null,
+     "footnote": null
+    },
+    {
+     "title": "Say It To Me S.A.N.T.O.S.",
+     "transition": "",
+     "length_secs": null,
+     "footnote": null
+    }
+   ]
+  }
+ ],
+ "gaps": {
+  "punch-you-in-the-eye": 4,
+  "back-on-the-train": 8,
+  "theme-from-the-bottom": 3,
+  "nicu": 16,
+  "my-friend-my-friend": 2,
+  "evolve": 26,
+  "monsters": 8,
+  "possum": 3,
+  "chalk-dust-torture": 4,
+  "no-men-in-no-man-s-land": 2,
+  "dirt": 4,
+  "mercury": 9,
+  "golden-age": 5,
+  "everything-s-right": 3,
+  "free": 3,
+  "drift-while-you-re-sleeping": 3,
+  "auld-lang-syne": 44,
+  "you-enjoy-myself": 7,
+  "blaze-on": 2,
+  "waste": 8,
+  "julius": 5,
+  "also-sprach-zarathustra": 6,
+  "golgi-apparatus": 18,
+  "wilson": 7,
+  "say-it-to-me-s-a-n-t-o-s": 9
+ }
+}

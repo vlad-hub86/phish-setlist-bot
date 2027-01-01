@@ -1,6 +1,13 @@
 {
  "shows": [
   {
+   "showdate": "2026-12-31",
+   "venue": "Madison Square Garden",
+   "city": "New York",
+   "state": "NY",
+   "complete": true
+  },
+  {
    "showdate": "2026-12-30",
    "venue": "Madison Square Garden",
    "city": "New York",
