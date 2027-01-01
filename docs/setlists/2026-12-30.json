@@ -145,5 +145,103 @@
   "split-open-and-melt": 6,
   "the-moma-dance": 6,
   "prince-caspian": 1
+ },
+ "phishin": {
+  "show": "https://phish.in/2026-12-30",
+  "tracks": {
+   "1:1": {
+    "u": "https://phish.in/2026-12-30/stash",
+    "d": 936
+   },
+   "1:2": {
+    "u": "https://phish.in/2026-12-30/buried-alive",
+    "d": 158
+   },
+   "1:3": {
+    "u": "https://phish.in/2026-12-30/ac-dc-bag",
+    "d": 633
+   },
+   "1:4": {
+    "u": "https://phish.in/2026-12-30/dinner-and-a-movie",
+    "d": 761,
+    "tags": [
+     {
+      "name": "Alt Rig",
+      "notes": "Featured Trey on mini drum kit"
+     },
+     {
+      "name": "Unfinished"
+     }
+    ]
+   },
+   "1:5": {
+    "u": "https://phish.in/2026-12-30/fuego",
+    "d": 1029,
+    "tags": [
+     {
+      "name": "Unfinished"
+     }
+    ]
+   },
+   "1:6": {
+    "u": "https://phish.in/2026-12-30/letting-go",
+    "d": 392,
+    "tags": [
+     {
+      "name": "Debut"
+     }
+    ]
+   },
+   "1:7": {
+    "u": "https://phish.in/2026-12-30/divided-sky",
+    "d": 827
+   },
+   "1:8": {
+    "u": "https://phish.in/2026-12-30/wolfmans-brother",
+    "d": 715
+   },
+   "2:1": {
+    "u": "https://phish.in/2026-12-30/sigma-oasis",
+    "d": 805
+   },
+   "2:2": {
+    "u": "https://phish.in/2026-12-30/simple",
+    "d": 1053
+   },
+   "2:3": {
+    "u": "https://phish.in/2026-12-30/ruby-waves",
+    "d": 782,
+    "tags": [
+     {
+      "name": "Alt Rig",
+      "notes": "Featured Trey on mini drum kit"
+     }
+    ]
+   },
+   "2:4": {
+    "u": "https://phish.in/2026-12-30/pillow-jets",
+    "d": 1166
+   },
+   "2:5": {
+    "u": "https://phish.in/2026-12-30/tube",
+    "d": 374
+   },
+   "2:6": {
+    "u": "https://phish.in/2026-12-30/whats-the-use",
+    "d": 557
+   },
+   "2:7": {
+    "u": "https://phish.in/2026-12-30/split-open-and-melt",
+    "d": 833
+   },
+   "e:1": {
+    "u": "https://phish.in/2026-12-30/the-moma-dance",
+    "d": 413
+   },
+   "e:2": {
+    "u": "https://phish.in/2026-12-30/prince-caspian",
+    "d": 436
+   }
+  }
  }
 }

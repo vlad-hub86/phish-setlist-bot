@@ -75,12 +75,6 @@
     {
       "job": "backfill-2026",
       "trigger": "cadence",
-      "time": "2026-12-13T09:38:07Z",
-      "ok": true
-    },
-    {
-      "job": "backfill-2026",
-      "trigger": "cadence",
       "time": "2026-12-14T01:22:29Z",
       "ok": true
     },
@@ -371,7 +365,13 @@
       "trigger": "cadence",
       "time": "2026-12-31T16:40:04Z",
       "ok": true
+    },
+    {
+      "job": "backfill-2026",
+      "trigger": "cadence",
+      "time": "2027-01-01T02:41:24Z",
+      "ok": true
     }
   ],
-  "backfill_last": "2026-12-31T16:40:04Z"
+  "backfill_last": "2027-01-01T02:41:24Z"
 }

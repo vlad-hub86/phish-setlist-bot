@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T16:40:04Z",
+ "generated_at": "2027-01-01T02:41:24Z",
  "songs": {
   "46-days": {
    "pi_slug": "46-days",
@@ -1330,6 +1330,12 @@
    "original": true,
    "plays_recorded": 22,
    "debut": "2014-10-31"
+  },
+  "letting-go": {
+   "pi_slug": "letting-go",
+   "original": true,
+   "plays_recorded": 1,
+   "debut": "2026-12-30"
   }
  }
 }
