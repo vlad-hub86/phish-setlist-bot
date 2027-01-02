@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T18:10:05Z",
+ "generated_at": "2027-01-02T02:40:19Z",
  "songs": {
   "46-days": {
    "pi_slug": "46-days",
@@ -1336,6 +1336,13 @@
    "original": true,
    "plays_recorded": 1,
    "debut": "2026-12-30"
+  },
+  "auld-lang-syne": {
+   "pi_slug": "auld-lang-syne",
+   "original": false,
+   "artist": "Robert Burns",
+   "plays_recorded": 32,
+   "debut": "1989-12-30"
   }
  }
 }
